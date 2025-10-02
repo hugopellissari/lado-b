@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sua Plataforma — Tipo TikTok, 15% de taxa</title>
+    <meta name="description" content="Imagine se o TikTok liberasse conteúdo adulto e você pudesse vender prévias no feed. Aqui é assim. Taxa de apenas 15%." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+            colors: { brand: { DEFAULT: "#ff3b6a", dark: "#cc2f56" } },
+            boxShadow: { phone: "0 20px 60px rgba(0,0,0,.5)" }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      .blurred { filter: blur(18px); transition: filter .5s ease; }
+      .unblurred { filter: blur(0); }
+      .notch { position:absolute; top:10px; left:50%; transform:translateX(-50%); width:120px; height:22px; background:rgba(0,0,0,.7); border-radius:12px; }
+      .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,.06); }
+      .gradient-hero { background: radial-gradient(900px 360px at 50% -10%, rgba(255,59,106,.25), transparent 60%); }
+      input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+      input[type=number] { -moz-appearance: textfield; }
+    </style>
+  </head>
+  <body class="bg-black text-white font-sans">
+    <!-- ================= TOP NAV ================= -->
+    <nav class="w-full fixed top-0 left-0 z-50 bg-black/60 backdrop-blur border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="text-lg font-bold">
+          <!-- Placeholder logo -->
+          <span class="text-brand">[LOGO]</span>
+        </div>
+        <div>
+          <a href="#form" class="px-5 py-2 rounded-full bg-brand hover:bg-brand-dark transition font-semibold text-sm">Quero fazer parte</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <header class="gradient-hero pt-28">
+      <div class="max-w-7xl mx-auto px-6 pb-16 text-center">
+        <h1 class="text-4xl sm:text-6xl font-extrabold mt-4 leading-tight">
+          Você posta seu conteúdo,<br class="hidden sm:block" /> a gente faz o resto.
+        </h1>
+        <p class="text-lg sm:text-xl max-w-3xl mx-auto mt-4 opacity-80">
+          Você não precisa de seguidores para começar a vender. E nossa taxa, a menor do mercado - apenas <strong class="text-brand">15%</strong>.
+        </p>
+        <div class="mt-8 flex items-center justify-center gap-3">
+          <a href="#demo" class="px-6 py-3 rounded-full bg-brand hover:bg-brand-dark transition font-semibold">Ver Demo</a>
+          <a href="#form" class="px-6 py-3 rounded-full glass border border-white/10 hover:bg-white/10 transition">Quero fazer parte</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =============== VALUE PROP / FEATURES =============== -->
+    <section class="py-14 sm:py-18">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-6">
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <h3 class="font-semibold mb-2">Mais alcance</h3>
+          <p class="text-sm opacity-80">Você não precisa de milhares de seguidores. Seu conteúdo é destacado no nosso feed, estilo TikTok.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <h3 class="font-semibold mb-2">Compra com um clique</h3>
+          <p class="text-sm opacity-80">Curtiu a prévia? Seu fã compra direto no feed, com apenas um click. Sem cartão de crédito ou checkout.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <h3 class="font-semibold mb-2">Menor taxa</h3>
+          <p class="text-sm opacity-80">Apenas 15%. <br class="hidden sm:block" /><strong>Promoção para os primerios criadores: taxa vitalícia de 10%.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DEMO (own section) ================= -->
+    <section id="demo" class="py-16 sm:py-24 bg-[rgb(10,10,10)]">
+      <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mb-3">Como funciona?</h2>
+          <p class="text-base sm:text-lg opacity-80 mb-6">Se o TikTok permitisse conteúdo hot, seria assim. Sem assinaturas, apenas pay-per-view</p>
+          <ul class="space-y-3 text-sm opacity-90">
+            <li>• Nosso feed de vídeos garante alcance para seu conteúdo</li>
+            <li>• O fã compra moedas virtuais para desbloquear conteúdo.</li>
+            <li>• Os fãs navegam pelas prévias. Curtiu? Basta um click, e a venda é realizada. </li>
+          </ul>
+        </div>
+
+        <!-- Phone mockup smaller -->
+        <div class="flex justify-center">
+          <div class="relative w-[250px] sm:w-[270px] aspect-[9/19.5] rounded-[2rem] bg-black/60 border border-white/10 shadow-phone overflow-hidden">
+            <div class="notch"></div>
+            <div class="absolute inset-0 bg-black">
+              <img id="demo-gif" src="https://s14.gifyu.com/images/bwIBH.gif" alt="Demo" class="h-full w-full object-cover blurred" />
+              <div class="absolute inset-x-0 bottom-5 flex justify-center px-4">
+                <button id="unlock-btn" class="h-12 w-full max-w-[210px] bg-brand text-white font-semibold rounded-full shadow-lg hover:bg-brand-dark transition">
+                  Desbloquear por R$ 4,99
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============== CALCULADORA (diferença apenas) =============== -->
+    <!-- <section id="calc" class="py-16 sm:py-24">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Mais no bolso</h2>
+        <p class="opacity-80 mt-2">Veja só a diferença: 15% vs 20%.</p>
+        <div class="glass rounded-2xl border border-white/10 p-6 mt-8">
+          <div class="grid md:grid-cols-[1fr_auto_1fr] gap-6 items-end max-w-xl mx-auto">
+            <div>
+              <label class="text-sm opacity-80">Vendas mensais (R$)</label>
+              <input id="rev" type="number" inputmode="numeric" value="5000" class="mt-2 w-full rounded-xl bg-white/5 border border-white/10 px-4 py-3 outline-none focus:border-brand" />
+            </div>
+            <div class="hidden md:block text-3xl font-extrabold">→</div>
+            <div class="glass rounded-xl p-5 border border-white/10">
+              <div class="text-xs opacity-70">Extra no nosso app</div>
+              <div id="diff" class="text-3xl font-extrabold mt-1">R$ 350,00</div>
+              <div class="text-xs opacity-60 mt-1">+7% sempre</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ================== CTA FINAL ================== -->
+    <section id="form" class="py-20 text-center px-6">
+      <h3 class="text-3xl sm:text-4xl font-extrabold">Entre na lista de espera</h3>
+      <p class="opacity-80 mt-2">Deixe seu email e seja o primeiro a monetizar no nosso feed. Os primeiros 10 criadores terão desconto vitalício. Apenas 10%.</p>
+      <form action="https://formspree.io/f/xgvnyawr" method="POST" class="mt-6 flex flex-col sm:flex-row justify-center gap-3 max-w-md mx-auto">
+        <input type="email" name="email" required placeholder="Seu email" class="flex-1 px-4 py-3 rounded-full bg-white/5 border border-white/10 focus:border-brand outline-none" />
+        <button type="submit" class="px-6 py-3 rounded-full bg-brand hover:bg-brand-dark transition font-semibold">Quero entrar</button>
+      </form>
+    </section>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script>
+      // Demo unlock logic
+      const unlockBtn = document.getElementById('unlock-btn');
+      const demoGif = document.getElementById('demo-gif');
+      unlockBtn?.addEventListener('click', () => {
+        const src = demoGif.src;
+        demoGif.src = '';
+        demoGif.offsetHeight;
+        demoGif.src = src;
+        demoGif.classList.remove('blurred');
+        demoGif.classList.add('unblurred');
+        unlockBtn.style.display = 'none';
+      });
+
+      // Calculadora
+      const rev = document.getElementById('rev');
+      const diff = document.getElementById('diff');
+      const brl = (n) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+      const updateCalc = () => {
+        const val = Math.max(0, parseFloat(rev.value || '0'));
+        const delta = val * 0.07;
+        diff.textContent = brl(delta);
+      };
+      rev?.addEventListener('input', updateCalc);
+      updateCalc();
+    </script>
+  </body>
+</html>
